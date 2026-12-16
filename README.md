@@ -25,9 +25,9 @@ Here you can find a BOM for the different power supply variations : <br>
 [SONY PSU bom xlsx file](https://github.com/Toucan45/Open-Mac-Psu/blob/32ab051dbc95035807b1feb3e86211b6a79a08f5/BOM/SonyBom.xlsx) <br>
 [Power Cord bom xlsx file](https://github.com/Toucan45/Open-Mac-Psu/blob/32ab051dbc95035807b1feb3e86211b6a79a08f5/BOM/J1Cord.xlsx) </p>
 
-_(12/16/26) DigiKey seems to have all 3 power supplies in stock_
-The IRM power supplies seem to be sporadically in stock on mouser and digikey. If they are out of stock on your favorite part supplier, consider shopping around. The xlsx BOM files can be imported to any of your favorite part supplier(s). 
-The LED and associated resistor is optional. You may also be able to re use the fuse and/or mains connector from your old power supply. 
+_(12/16/26) DigiKey seems to have all 3 power supplies in stock_ <br>
+The IRM power supplies seem to be sporadically in stock on mouser and digikey. If they are out of stock on your favorite part supplier, consider shopping around. The xlsx BOM files can be imported to any of your favorite part supplier(s). <br>
+The LED and associated resistor is optional. You may also be able to re use the fuse(not fuse holder) and/or mains connector from your old power supply.  </p>
 
 ## Assembly
 
