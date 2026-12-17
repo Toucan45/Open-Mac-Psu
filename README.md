@@ -20,10 +20,12 @@ I personally found that JLCPCB provided the cheapest prices as of 2026, but I en
 Here you can find a BOM for the different power supply variations : <br>
 [Mouser BOM/Cart link](https://www.mouser.com/Tools/SavedCart/Share?AccessID=ede8b16457) <br>
 [Mouser BOM for power cord](https://www.mouser.com/Tools/SavedCart/Share?AccessID=fe829de712) <br>
-[Apple PSU bom xlsx file](https://github.com/Toucan45/Open-Mac-Psu/blob/32ab051dbc95035807b1feb3e86211b6a79a08f5/BOM/AppleBom.xlsx) <br>
+[Hitachi PSU bom xlsx file](https://github.com/Toucan45/Open-Mac-Psu/blob/32ab051dbc95035807b1feb3e86211b6a79a08f5/BOM/AppleBom.xlsx) <br>
 [Astec PSU bom xlsx file](https://github.com/Toucan45/Open-Mac-Psu/blob/32ab051dbc95035807b1feb3e86211b6a79a08f5/BOM/AstecBom.xlsx) <br>
 [SONY PSU bom xlsx file](https://github.com/Toucan45/Open-Mac-Psu/blob/32ab051dbc95035807b1feb3e86211b6a79a08f5/BOM/SonyBom.xlsx) <br>
 [Power Cord bom xlsx file](https://github.com/Toucan45/Open-Mac-Psu/blob/32ab051dbc95035807b1feb3e86211b6a79a08f5/BOM/J1Cord.xlsx) </p>
+
+IRM-60-12 and IRM-60-5 may be replaced with IRM-45-12 and IRM-45-5 to save $3-4 or if one part is out of stock. Even with the IRM 45 series, the PSU outputs more amps on each rail than the original PSU. 
 
 _(12/16/26) DigiKey seems to have all 3 power supplies in stock_ <br>
 The IRM power supplies seem to be sporadically in stock on mouser and digikey. If they are out of stock on your favorite part supplier, consider shopping around. The xlsx BOM files can be imported to any of your favorite part supplier(s). <br>
