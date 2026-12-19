@@ -42,4 +42,7 @@ Any consumer, industry, or company has the right to edit, modify, reproduce, and
 You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission." <br>
 "The person who associated a work with this deed makes no warranties about the work, and disclaims liability for all uses of the work, to the fullest extent permitted by applicable law." </p>
 
+## Open Source
+This project, pictures, files, and anything associated with the project is certified open source hardware
+<img alt="[OSHW] US002893 | Certified open source hardware | oshwa.org/cert" src="https://github.com/Toucan45/Open-Mac-Psu/blob/141ef3bd8c55facf2453d51d541ba5527bc4290a/images/certification-mark-US002893-stacked(1).png" />
 
