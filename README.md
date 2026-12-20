@@ -11,7 +11,7 @@ _an open solution to replacing faulty power supplies in macintosh se and se/30s_
 
 
 ## Gerbers
-Gerbers can be found [here](https://github.com/Toucan45/Open-Mac-Psu/tree/573422227fe0c304fcaa28862943a276e656f22d/Gerbers) or in the /gerbers directory. You may also edit and generate gerbers however you may please with the KiCad files. <br>
+Gerbers can be found in the /gerbers directory. You may also edit and generate gerbers however you may please with the KiCad files. <br>
 I personally found that JLCPCB provided the cheapest prices as of 2026, but I encourage you to check multiple places. 
 
 ## BOM
